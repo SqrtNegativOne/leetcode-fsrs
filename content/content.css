@@ -1,0 +1,100 @@
+/* Floating rating bar at the bottom of LeetCode problem pages */
+
+#lcfsrs-bar {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 99999;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.lcfsrs-inner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(20, 20, 40, 0.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(233, 69, 96, 0.3);
+  border-radius: 12px;
+  padding: 8px 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.lcfsrs-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #e94560;
+  margin-right: 4px;
+  user-select: none;
+}
+
+.lcfsrs-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 6px 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  transition: opacity 0.15s, transform 0.1s;
+  min-width: 46px;
+}
+
+.lcfsrs-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.lcfsrs-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.lcfsrs-btn:disabled {
+  opacity: 0.2;
+  cursor: not-allowed;
+}
+
+.lcfsrs-num {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.lcfsrs-label {
+  font-size: 9px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.lcfsrs-login-msg {
+  font-size: 11px;
+  color: #ffaa44;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lcfsrs-login-link {
+  color: #ffcc77;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid #7a4000;
+  border-radius: 4px;
+  padding: 2px 8px;
+  background: #3d2000;
+  transition: background 0.15s;
+}
+
+.lcfsrs-login-link:hover {
+  background: #5a3000;
+}
+
+.lcfsrs-feedback {
+  font-size: 11px;
+  font-weight: 500;
+  margin-left: 4px;
+  min-width: 80px;
+  white-space: nowrap;
+}

@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  color: #e0e0e0;
+  background: #1a1a2e;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* --- Header --- */
+.header {
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #16213e;
+  border-bottom: 1px solid #0f3460;
+  color: #e94560;
+}
+
+/* --- Login Banner --- */
+.login-banner {
+  padding: 7px 14px;
+  background: #3d2000;
+  border-bottom: 1px solid #7a4000;
+  font-size: 11px;
+  color: #ffaa44;
+  line-height: 1.4;
+}
+
+.login-banner a {
+  color: #ffcc77;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+/* --- Loading --- */
+.loading-text {
+  padding: 30px;
+  text-align: center;
+  color: #888;
+}
+
+/* --- Rating View --- */
+.problem-info {
+  padding: 12px 14px 8px;
+}
+
+.problem-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.problem-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.difficulty {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.difficulty.easy { background: #00b8a3; color: #000; }
+.difficulty.medium { background: #ffc01e; color: #000; }
+.difficulty.hard { background: #ff375f; color: #fff; }
+
+.tags {
+  font-size: 11px;
+  color: #888;
+}
+
+.solved-status {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+.solved-status.solved { color: #00b8a3; }
+.solved-status.not-solved { color: #888; }
+
+.review-info {
+  font-size: 11px;
+  color: #666;
+}
+
+/* --- Rating Buttons --- */
+.rating-section {
+  padding: 8px 14px 12px;
+}
+
+.rating-label {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 8px;
+}
+
+.buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.btn {
+  flex: 1;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 2px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  transition: opacity 0.15s, transform 0.1s;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+.btn-num {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.btn-label {
+  font-size: 9px;
+  font-weight: 500;
+}
+
+.btn-1 { background: #ff4757; color: #fff; }
+.btn-2 { background: #ff6348; color: #fff; }
+.btn-3 { background: #ffa502; color: #000; }
+.btn-4 { background: #2ed573; color: #000; }
+.btn-5 { background: #1e90ff; color: #fff; }
+
+/* --- Feedback --- */
+.feedback {
+  padding: 8px 14px 12px;
+  font-size: 12px;
+  color: #2ed573;
+  text-align: center;
+}
+
+.feedback.error {
+  color: #ff4757;
+}
+
+/* --- Suggestion View --- */
+#suggestion-content {
+  padding: 12px 14px;
+}
+
+.suggestion-concept {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 4px;
+}
+
+.suggestion-concept strong {
+  color: #e94560;
+}
+
+.retrievability-bar {
+  height: 4px;
+  background: #333;
+  border-radius: 2px;
+  margin: 6px 0;
+  overflow: hidden;
+}
+
+.retrievability-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.3s;
+}
+
+.suggestion-problem {
+  margin-top: 10px;
+}
+
+.suggestion-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.suggestion-meta {
+  font-size: 11px;
+  color: #888;
+  margin: 4px 0;
+}
+
+.suggestion-reason {
+  font-size: 11px;
+  color: #aaa;
+  margin-bottom: 8px;
+}
+
+.open-link {
+  display: inline-block;
+  padding: 6px 14px;
+  background: #e94560;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.open-link:hover {
+  background: #c9384f;
+}
+
+/* --- Stats --- */
+.stats {
+  padding: 8px 14px 12px;
+  font-size: 11px;
+  color: #555;
+  border-top: 1px solid #222;
+}
+
+/* --- Onboarding --- */
+#onboarding-view {
+  padding: 14px;
+}
+
+.onboarding-text {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.onboarding-text ol {
+  margin-left: 18px;
+  margin-top: 6px;
+}
+
+.onboarding-text li {
+  margin-bottom: 2px;
+}

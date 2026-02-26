@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">LeetCode FSRS</div>
+
+  <!-- Login warning banner (shown over rating view when not logged in) -->
+  <div id="login-banner" class="login-banner hidden">
+    Not logged in to LeetCode — solved detection disabled.
+    Buttons 3–5 unavailable.
+    <a href="https://leetcode.com/accounts/login/" id="login-link">Log in</a>
+  </div>
+
+  <!-- Loading state -->
+  <div id="loading" class="view">
+    <div class="loading-text">Loading...</div>
+  </div>
+
+  <!-- Rating mode: shown when on a LeetCode problem page -->
+  <div id="rating-view" class="view hidden">
+    <div class="problem-info">
+      <div class="problem-title" id="problem-title"></div>
+      <div class="problem-meta">
+        <span class="difficulty" id="problem-difficulty"></span>
+        <span class="tags" id="problem-tags"></span>
+      </div>
+      <div class="solved-status" id="solved-status"></div>
+      <div class="review-info" id="review-info"></div>
+    </div>
+    <div class="rating-section">
+      <div class="rating-label">How did it go?</div>
+      <div class="buttons">
+        <button class="btn btn-1" data-btn="1" title="Couldn't do it">
+          <span class="btn-num">1</span>
+          <span class="btn-label">Couldn't</span>
+        </button>
+        <button class="btn btn-2" data-btn="2" title="Right direction but couldn't solve">
+          <span class="btn-num">2</span>
+          <span class="btn-label">Direction</span>
+        </button>
+        <button class="btn btn-3" data-btn="3" title="Barely did it">
+          <span class="btn-num">3</span>
+          <span class="btn-label">Barely</span>
+        </button>
+        <button class="btn btn-4" data-btn="4" title="Could do it">
+          <span class="btn-num">4</span>
+          <span class="btn-label">Could</span>
+        </button>
+        <button class="btn btn-5" data-btn="5" title="Easily did it">
+          <span class="btn-num">5</span>
+          <span class="btn-label">Easily</span>
+        </button>
+      </div>
+    </div>
+    <div class="feedback hidden" id="feedback"></div>
+  </div>
+
+  <!-- Suggestion mode: shown when NOT on a LeetCode problem page -->
+  <div id="suggestion-view" class="view hidden">
+    <div id="suggestion-content"></div>
+    <div class="stats" id="stats"></div>
+  </div>
+
+  <!-- Onboarding: shown when no data exists -->
+  <div id="onboarding-view" class="view hidden">
+    <div class="onboarding-text">
+      <p><strong>Welcome!</strong> Get started by:</p>
+      <ol>
+        <li>Go to any LeetCode problem</li>
+        <li>Try solving it</li>
+        <li>Rate yourself using the buttons</li>
+      </ol>
+      <p>The extension will track your progress and suggest problems using spaced repetition.</p>
+    </div>
+    <a href="https://leetcode.com/problemset/" class="open-link" id="open-leetcode">
+      Open LeetCode
+    </a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

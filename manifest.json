@@ -1,0 +1,45 @@
+{
+  "manifest_version": 2,
+  "name": "LeetCode FSRS",
+  "version": "1.0.0",
+  "description": "Spaced repetition for LeetCode problems and concepts using FSRS.",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "*://leetcode.com/*"
+  ],
+  "background": {
+    "scripts": [
+      "lib/ts-fsrs.umd.js",
+      "src/storage.js",
+      "src/fsrs-engine.js",
+      "src/leetcode-api.js",
+      "src/suggestion.js",
+      "src/background.js"
+    ],
+    "persistent": false
+  },
+  "browser_action": {
+    "default_icon": "icons/icon-48.png",
+    "default_title": "LeetCode FSRS",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://leetcode.com/problems/*"],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "leetcode-fsrs@extension",
+      "strict_min_version": "109.0"
+    }
+  }
+}
